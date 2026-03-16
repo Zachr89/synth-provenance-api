@@ -1,0 +1,15 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.db
+*.sqlite
+.env
+.git
+.gitignore
+README.md
+tests/
+.pytest_cache/
